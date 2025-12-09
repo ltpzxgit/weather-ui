@@ -1,0 +1,201 @@
+/* ===== Global ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* ===== Layout ===== */
+.app-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  transition: background 0.6s ease;
+}
+
+/* ===== Main Card ===== */
+.app-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  padding: 26px 28px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+  color: #111827;
+}
+
+/* ===== Header ===== */
+.app-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.app-desc {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 18px;
+}
+
+/* ===== Search ===== */
+.search-form {
+  margin-bottom: 16px;
+}
+
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+  background: #f9fafb;
+  color: #111827;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.search-btn {
+  border-radius: 999px;
+  padding: 10px 18px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.search-btn:hover {
+  background: #1d4ed8;
+}
+
+.search-btn:disabled {
+  background: #9ca3af;
+  cursor: default;
+}
+
+/* ===== Feedback ===== */
+.error-box {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.empty-hint {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* ===== Weather Result ===== */
+.weather-card {
+  margin-top: 8px;
+  border-radius: 20px;
+  padding: 16px;
+  animation: fadeUp 0.35s ease-out;
+  box-shadow: 0 15px 30px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(6px);
+}
+
+.weather-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.weather-city {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.weather-source {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.weather-temp {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.weather-condition {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* ===== Dynamic Weather Backgrounds ===== */
+
+.bg-default {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.bg-clear {
+  background: linear-gradient(135deg, #fceabb, #f8b500);
+}
+
+.bg-cloudy {
+  background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+}
+
+.bg-rain {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+}
+
+.bg-snow {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+}
+
+/* ===== Weather Card Themes ===== */
+
+.card-default {
+  background: #eff6ff;
+}
+
+.card-clear {
+  background: linear-gradient(135deg, #fef9c3, #fffbeb);
+}
+
+.card-cloudy {
+  background: linear-gradient(135deg, #e5e7eb, #f3f4f6);
+}
+
+.card-rain {
+  background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+}
+
+.card-snow {
+  background: linear-gradient(135deg, #e0f2fe, #f9fafb);
+}
+
+/* ===== Card Animation ===== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
